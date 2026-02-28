@@ -1,0 +1,77 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f7f7f7;
+  padding: 40px;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  max-width: 500px;
+  margin: 16px auto 0;
+}
+
+.filters > div {
+  display: flex;
+  gap: 8px;
+}
+
+.filters button.active {
+  font-weight: bold;
+}
+
+.counter {
+  margin: 10px auto 0;
+  max-width: 500px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
